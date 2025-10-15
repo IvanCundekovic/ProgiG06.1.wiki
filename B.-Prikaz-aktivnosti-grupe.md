@@ -1,4 +1,4 @@
-TO DO
+
 #Dnevnik sastajanja
 
 1. sastanak
