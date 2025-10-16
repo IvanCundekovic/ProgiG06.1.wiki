@@ -1,1 +1,0 @@
-## Tehnologije korištene u ovom projektu:
