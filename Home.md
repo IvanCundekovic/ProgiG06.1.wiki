@@ -16,13 +16,7 @@
 
 ##### Nastavnik: Vlado Sruk
 
-##### Članovi: 
-###### Tomislav Cvitanović
-###### Luka Šepec
-###### Ivan Cundeković
-###### Dino Islamović
-###### Leo Žižić
-###### Jakša Jurlina
+##### Članovi: Tomislav Cvitanović, Luka Šepec, Ivan Cundeković, Dino Islamović, Leo Žižić, Jakša Jurlina
 
 
 
