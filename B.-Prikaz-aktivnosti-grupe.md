@@ -88,7 +88,7 @@
 | Opis pojedinih obrazaca | 4  | 0  | 0  | 0  | 0  | 0  | 4  |
 | Dijagram obrazaca | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
 | Sekvencijski dijagrami | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
-| Opis ostalih zahtjeva | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Opis ostalih zahtjeva | 3  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Arhitektura i dizajn sustava | 0  | 0  | 0  | 10  | 0  | 0  | 0  |
 | Baza podataka | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram razreda | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
