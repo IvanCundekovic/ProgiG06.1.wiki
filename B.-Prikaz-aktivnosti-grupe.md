@@ -42,6 +42,26 @@
         - Idući tjedan fokus je stavljen na upoznavanje rada s Gitom
         - Također se preporuča proučavanje React-a i Next.js-a
     4. Svaki član tima javlja kada će biti dostupan za idući sastanak
+## 3.sastanak
+* Datum 18.listopada 2025
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+    1. Izvještaj o napretku
+        - Svaki član je izvijestio o upoznavanju tehnologija i početnom radu s Gitom
+        - Utvrđeno je da svi članovi uspješno prate zadane korake
+    2. Kreiranje osnovne strukture aplikacije
+    3. Dogovor oko uloga i početnih zadataka
+          - Početno raspoređivanje jednostavnih zadataka kako bi se članovi navikli na workflow
+    4. Razrada minimalnog funkcionalnog prototipa
+* Zadaci tima:
+     1. Voditelj tima postavlja početni Next.js projekt i inicijalni codebase
+     2. Koordinator tima ažurira Wiki s definiranom strukturom projekta
+     3. Članovi tima preuzimaju male zadatke:
+          - kreiranje početnih komponenti
+          - dodavanje osnovnih stilova
+          - testiranja rada Git branching modela
+     4. Dogovor termina za iduci sastanak 
+
         
 
 
@@ -49,12 +69,12 @@
 # Plan rada
 | Aktivnost / Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
 |------------------------|----|----|----|----|----|----|----|----|----|-----|-----|-----|-----|-----------|
-| Organizacija tima | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+| Organizacija tima | 0 | 4 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 | Postavljanje repozitorija i Wiki-a | 0 | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | IC,TC |
-| Odabir tehnologije | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| Planiranje i razrada specifikacije programske potpore | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| Korištenje i upoznavanje tehnologija i alata | 0 | 0 | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| Dokumentacija i dnevnik sastanaka | 0 | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | TC |
+| Odabir tehnologije | 0 | 0 | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+| Planiranje i razrada specifikacije programske potpore | 0 | 0 | 4 | 2 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+| Korištenje i upoznavanje tehnologija i alata | 0 | 0 | 35 | 15 | 13 | 12 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+| Dokumentacija i dnevnik sastanaka | 0 | 2 | 6 | 6 | 10 | 14 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | TC, IC |
 | / | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 | / | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 | / | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
@@ -62,14 +82,14 @@
 # Tablica aktivnosti
 | Aktivnost / Komponenta | TC | IC | LS | DI | LŽ | JK | Ukupno sati |
 |------------------------|----|----|----|----|----|----|------------|
-| Upravljanje projektom | 2  | 2  | 1  | 1  | 1  | 1  | 8  |
-| Opis projektnog zadatka | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Funkcionalni zahtjevi | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Opis pojedinih obrazaca | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Dijagram obrazaca | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Sekvencijski dijagrami | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Upravljanje projektom | 6  | 6  | 2  | 2  | 2  | 1  | 21  |
+| Opis projektnog zadatka | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
+| Funkcionalni zahtjevi | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
+| Opis pojedinih obrazaca | 4  | 0  | 0  | 0  | 0  | 0  | 4  |
+| Dijagram obrazaca | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
+| Sekvencijski dijagrami | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
 | Opis ostalih zahtjeva | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Arhitektura i dizajn sustava | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Arhitektura i dizajn sustava | 0  | 0  | 0  | 10  | 0  | 0  | 0  |
 | Baza podataka | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram razreda | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram stanja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
@@ -79,7 +99,7 @@
 | Ispitivanje programskog rješenja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram razmještaja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Upute za puštanje u pogon | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Dnevnik sastajanja | 1  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Dnevnik sastajanja | 5  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Zaključak i budući rad | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Popis literature | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Izrada početne stranice | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
