@@ -24,7 +24,7 @@
         - Voditelj tima će kreirati repozitorij i dodati članove tima i profesore
    2. Dodavanje Wiki predloška
         - Koordinator tima će dodati predložak dokumentacije i početi voditi dokumentaciju   
-## 2.sastanak
+## 2. sastanak
 * Datum: 13.listopada 2025.
 * Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
 * Teme sastanka:
@@ -42,7 +42,8 @@
         - Idući tjedan fokus je stavljen na upoznavanje rada s Gitom
         - Također se preporuča proučavanje React-a i Next.js-a
     4. Svaki član tima javlja kada će biti dostupan za idući sastanak
-## 3.sastanak
+
+## 3. sastanak
 * Datum 18.listopada 2025
 * Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
 * Teme sastanka:
@@ -60,11 +61,55 @@
           - kreiranje početnih komponenti
           - dodavanje osnovnih stilova
           - testiranja rada Git branching modela
-     4. Dogovor termina za iduci sastanak 
+     4. Dogovor termina za idući sastanak 
 
-        
+## 4. sastanak
+* Datum: 18. listopada 2025.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Izvještaj o napretku
+  2. Razmještaj uloga radi efikasnijeg rada
+  3. Rasprava o izgledu web stranice
+* Zadaci tima:
+  1. Nastavak rada na dokumentaciji
+  2. Rad na sustavu za prijavu korisnika
+  3. Dogovor termina za idući sastanak
 
+## 5. sastanak
+* Datum: 24. listopada 2025.
+* Prisustvovali: Tomislav Cvitanović, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Izvještaj o napretku
+  2. Povratne informacije asistenta
+* Zadaci tima:
+  1. Nastavak rada na dokumentaciji
+  2. Razvoj stranica sa videolekcijama i radionicama
+  3. Razvoj baze podataka
+  3. Dogovor termina za idući sastanak
 
+## 6. sastanak
+* Datum: 7. studenog 2025.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka: 
+  1. Izvještaj o napretku
+  2. Pripreme za predaju prve verzije
+* Zadaci tima:
+  1. Nastavak rada na dokumentaciji
+  2. Rad na recenzijama
+  3. Rad na stranici za radionice
+  4. Rad na stranici za videolekcije
+  5. Funkcionalnost baze podataka
+  6. Dogovor termina za idući sastanak
+
+## 7. sastanak
+* Datum: 13. studenog 2025.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Izvještaj o napretku
+  2. Posljednje pripreme prve verzije
+* Zadaci tima:
+  1. Dovršavanje poslova
+  2. Polishing
 
 # Plan rada
 | Aktivnost / Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
@@ -89,7 +134,7 @@
 | Dijagram obrazaca | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
 | Sekvencijski dijagrami | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
 | Opis ostalih zahtjeva | 3  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Arhitektura i dizajn sustava | 0  | 0  | 0  | 10  | 0  | 0  | 0  |
+| Arhitektura i dizajn sustava | 0  | 0  | 0  | 15  | 0  | 0  | 0  |
 | Baza podataka | 0  | 0  | 0  | 0  | 8  | 0  | 8  |
 | Dijagram razreda | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram stanja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
