@@ -134,9 +134,9 @@
 | Dijagram obrazaca | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
 | Sekvencijski dijagrami | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
 | Opis ostalih zahtjeva | 3  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Arhitektura i dizajn sustava | 0  | 0  | 0  | 15  | 0  | 0  | 0  |
+| Arhitektura i dizajn sustava | 0  | 0  | 0  | 13  | 0  | 0  | 0  |
 | Baza podataka | 0  | 0  | 0  | 0  | 8  | 0  | 8  |
-| Dijagram razreda | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Dijagram razreda | 0  | 0  | 0  | 2  | 0  | 0  | 0  |
 | Dijagram stanja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram aktivnosti | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram komponenti | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
