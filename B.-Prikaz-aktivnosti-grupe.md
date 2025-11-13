@@ -102,7 +102,7 @@
 | Dnevnik sastajanja | 5  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Zaključak i budući rad | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Popis literature | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Izrada početne stranice | 0  | 0  | 8  | 0  | 0  | 0  | 0  |
+| Izrada početne stranice | 0  | 0  | 8  | 0  | 0  | 10  | 0  |
 | Izrada baze podataka | 0  | 2  | 0  | 0  | 4  | 0  | 6 |
 | Spajanje s bazom podataka | 0  | 3  | 0  | 0  | 1  | 0  | 4  |
 | Izrada prezentacije | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
