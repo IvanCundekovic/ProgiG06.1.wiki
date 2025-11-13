@@ -90,7 +90,7 @@
 | Sekvencijski dijagrami | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
 | Opis ostalih zahtjeva | 3  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Arhitektura i dizajn sustava | 0  | 0  | 0  | 10  | 0  | 0  | 0  |
-| Baza podataka | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Baza podataka | 0  | 0  | 0  | 0  | 7  | 0  | 0  |
 | Dijagram razreda | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram stanja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram aktivnosti | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
