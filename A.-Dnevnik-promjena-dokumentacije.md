@@ -5,5 +5,6 @@
 |  3 | Ažurirani README.md, wiki home |  Dino Islamović       |  16.10.2025          |
 |  4 | Napisan "Opis projektnog zadatka" |Tomislav Cvitanović         | 18.10.2025           |
 |  5 | Napisana "Analiza zahtjeva"  |Tomislav Cvitanović         | 22.10.2025           |
-|  6 | Djelomično napisana "Arhitektura i dizajn sustava" | Dino Islamović | 4.10.2025 |
+|  6 | Djelomično napisana "Arhitektura i dizajn sustava" | Dino Islamović | 4.11.2025 |
 |  7 | Napisana "Specifikacija zahtjeva sustava" | Tomislav Cvitanović | 12.11.2025 |
+|  8 | Dovršena "Arhitektura i dizajn sustava" | Dino Islamović | 13.11.2025 |
