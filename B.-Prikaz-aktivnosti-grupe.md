@@ -120,10 +120,12 @@
 | Odabir tehnologije | 0 | 0 | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 | Planiranje i razrada specifikacije programske potpore | 0 | 0 | 4 | 2 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
 | Korištenje i upoznavanje tehnologija i alata | 0 | 0 | 35 | 15 | 13 | 12 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| Dokumentacija i dnevnik sastanaka | 0 | 2 | 6 | 6 | 10 | 14 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | TC, IC |
-| / | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| / | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| / | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+| Dokumentacija i dnevnik sastanaka | 0 | 2 | 6 | 6 | 10 | 14 | 7 | 5 | 5 | 5 | 5 | 5 | 5 | TC, DI, IC |
+| Vizualni dizajn | 0 | 0 | 4 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | DI |
+| Baza podataka | 0 | 0 | 4 | 8 | 10 | 8 | 4 | 4 | 4 | 2 | 2 | 2 | 2 | LZ, JJ, IC |
+| Frontend | 0 | 0 | 10 | 20 | 20 | 20 | 20 | 20 | 10 | 10 | 10 | 10 | 10 | JJ, LS, IC |
+| Backend | 0 | 5 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 6 | 6 | 6 | LZ, JJ, IC |
+| Testiranje | 0 | 0 | 0 | 2 | 2 | 4 | 4 | 10 | 10 | 10 | 10 | 10 | 10 | Svi |
 
 # Tablica aktivnosti
 | Aktivnost / Komponenta | TC | IC | LS | DI | LŽ | JK | Ukupno sati |
