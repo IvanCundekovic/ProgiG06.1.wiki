@@ -126,6 +126,7 @@
 | Frontend | 0 | 0 | 10 | 20 | 20 | 20 | 20 | 20 | 10 | 10 | 10 | 10 | 10 | JJ, LS, IC |
 | Backend | 0 | 5 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 6 | 6 | 6 | LZ, JJ, IC |
 | Testiranje | 0 | 0 | 0 | 2 | 2 | 4 | 4 | 10 | 10 | 10 | 10 | 10 | 10 | Svi |
+| Izrada prezentacije | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0 | 0 | 0 | 0 | 10 | 10 | Svi |
 
 # Tablica aktivnosti
 | Aktivnost / Komponenta | TC | IC | LS | DI | LŽ | JK | Ukupno sati |
