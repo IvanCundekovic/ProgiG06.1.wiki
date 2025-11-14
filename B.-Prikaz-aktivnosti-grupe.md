@@ -24,8 +24,9 @@
         - Voditelj tima će kreirati repozitorij i dodati članove tima i profesore
    2. Dodavanje Wiki predloška
         - Koordinator tima će dodati predložak dokumentacije i početi voditi dokumentaciju   
+
 ## 2. sastanak
-* Datum: 13.listopada 2025.
+* Datum: 13. listopada 2025.
 * Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
 * Teme sastanka:
     1. Potvrda komunikacijskih kanala
@@ -44,7 +45,7 @@
     4. Svaki član tima javlja kada će biti dostupan za idući sastanak
 
 ## 3. sastanak
-* Datum 18.listopada 2025
+* Datum 18. listopada 2025
 * Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
 * Teme sastanka:
     1. Izvještaj o napretku
@@ -64,7 +65,7 @@
      4. Dogovor termina za idući sastanak 
 
 ## 4. sastanak
-* Datum: 18. listopada 2025.
+* Datum: 20. listopada 2025.
 * Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
 * Teme sastanka:
   1. Izvještaj o napretku
@@ -127,29 +128,29 @@
 # Tablica aktivnosti
 | Aktivnost / Komponenta | TC | IC | LS | DI | LŽ | JK | Ukupno sati |
 |------------------------|----|----|----|----|----|----|------------|
-| Upravljanje projektom | 6  | 6  | 2  | 2  | 2  | 1  | 21  |
+| Upravljanje projektom | 6  | 6  | 2  | 2  | 2  | 1  | 19  |
 | Opis projektnog zadatka | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
 | Funkcionalni zahtjevi | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
 | Opis pojedinih obrazaca | 4  | 0  | 0  | 0  | 0  | 0  | 4  |
 | Dijagram obrazaca | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
 | Sekvencijski dijagrami | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
-| Opis ostalih zahtjeva | 3  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Arhitektura i dizajn sustava | 0  | 0  | 0  | 13  | 0  | 0  | 0  |
+| Opis ostalih zahtjeva | 3  | 0  | 0  | 0  | 0  | 0  | 3  |
+| Arhitektura i dizajn sustava | 0  |    | 0  | 13  | 0  | 0  | 13  |
 | Baza podataka | 0  | 0  | 0  | 0  | 8  | 0  | 8  |
-| Dijagram razreda | 0  | 0  | 0  | 2  | 0  | 0  | 0  |
+| Dijagram razreda | 0  | 0  | 0  | 2  | 0  | 0  | 2  |
 | Dijagram stanja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram aktivnosti | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram komponenti | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Korištene tehnologije i alati | 6  | 3  | 6  | 7  | 8  | 6  | 0  |
+| Korištene tehnologije i alati | 6  | 6  | 6  | 7  | 8  | 6  | 39  |
 | Ispitivanje programskog rješenja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram razmještaja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Upute za puštanje u pogon | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Dnevnik sastajanja | 5  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Dnevnik sastajanja | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
 | Zaključak i budući rad | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Popis literature | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Izrada početne stranice | 0  | 0  | 10  | 0  | 0  | 10  | 20  |
-| Izrada baze podataka | 0  | 2  | 0  | 0  | 4  | 0  | 6 |
-| Spajanje s bazom podataka | 0  | 3  | 0  | 0  | 1  | 0  | 4  |
+| Izrada početne stranice | 0  | 10  | 10  | 0  | 0  | 10  | 30  |
+| Izrada baze podataka | 0  | 3  | 0  | 0  | 4  | 0  | 7 |
+| Spajanje s bazom podataka | 0  | 4  | 0  | 0  | 1  | 0  | 5  |
 | Izrada prezentacije | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 
 ---
