@@ -174,7 +174,7 @@
 | Ispitivanje programskog rješenja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram razmještaja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Upute za puštanje u pogon | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Dnevnik sastajanja | 5  | 0  | 0  | 0  | 2  | 0  | 7  |
+| Dnevnik sastajanja | 5  | 0  | 0  | 2  | 0  | 0  | 7  |
 | Zaključak i budući rad | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Popis literature | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Izrada početne stranice | 0  | 10  | 10  | 0  | 0  | 10  | 30  |
