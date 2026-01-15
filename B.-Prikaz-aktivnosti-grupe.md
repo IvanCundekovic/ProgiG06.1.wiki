@@ -110,7 +110,33 @@
   2. Posljednje pripreme prve verzije
 * Zadaci tima:
   1. Dovršavanje poslova
-  2. Polishing
+
+## 8. sastanak
+* Datum: 5. prosinca 2025.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Dogovor o podjeli bodova
+  2. Daljnje aktivnosti
+* Zadaci tima:
+  1. Planiranje aktivnosti u drugom ciklusu
+
+## 9. sastanak
+* Datum: 19. prosinca 2025.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Izvještaj o napretku
+  2. Dogovor o aktivnostima za vrijeme praznika
+* Zadaci tima:
+  1. Implementacija FZ-ova
+
+## 10. sastanak
+* Datum: 9. siječnja 2026.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Izvještaj o napretku
+* Zadaci tima:
+  1. Dovršetak implementacije FZ-ova
+  2. Ispitivanje
 
 # Plan rada
 | Aktivnost / Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
