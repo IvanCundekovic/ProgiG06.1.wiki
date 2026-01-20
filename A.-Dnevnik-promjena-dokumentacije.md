@@ -8,3 +8,5 @@
 |  6 | Djelomično napisana "Arhitektura i dizajn sustava" | Dino Islamović | 4.11.2025 |
 |  7 | Napisana "Specifikacija zahtjeva sustava" | Tomislav Cvitanović | 12.11.2025 |
 |  8 | Dovršena "Arhitektura i dizajn sustava" | Dino Islamović | 13.11.2025 |
+|  9 | Nadograđeni dijagrami iz prvog ciklusa | Tomislav Cvitanović | 20.1.2026 |
+|  10 | Dovršeni dijagrami u poglavlju "Arhitektura i dizajn sustava" | Tomislav Cvitanović | 20.1.2026 |
