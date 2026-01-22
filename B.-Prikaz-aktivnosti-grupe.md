@@ -125,7 +125,7 @@
 * Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
 * Teme sastanka:
   1. Revidiranje ocjenjivanja nakon prvog ciklusa
-  2. Dogovor i ispravku dijagrama iz prvog ciklusa
+  2. Dogovor i ispravka dijagrama iz prvog ciklusa
   3. Dogovor o aktivnostima za vrijeme praznika
 
 ## 10. sastanak
@@ -147,7 +147,6 @@
 * Zadaci tima:
   1. Dovršetak implementacije FZ-ova
   2. Ispitivanje
-  3. Dovršetak implementacije
 
 ## 13. sastanak
 * Datum: 21. siječnja 2026.
@@ -158,24 +157,29 @@
   3. Razrada dijagrama stanja, komponenata, aktivnosti i razmještaja
 * Zadaci tima:
   1. Ispunjavanje tablice Plana rada i Tablice aktivnosti
+  2. Izrada dijagrama
+  3. Dovršetak pisanja manjih dijelova dokumentacije (zaključak, literatura...)
+
+
+
    
    
 
 # Plan rada
 | Aktivnost / Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
 |------------------------|----|----|----|----|----|----|----|----|----|-----|-----|-----|-----|-----------|
-| Organizacija tima | 0 | 4 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+| Organizacija tima | 0 | 4 | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | Svi |
 | Postavljanje repozitorija i Wiki-a | 0 | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | IC,TC |
 | Odabir tehnologije | 0 | 0 | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| Planiranje i razrada specifikacije programske potpore | 0 | 0 | 4 | 2 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| Korištenje i upoznavanje tehnologija i alata | 0 | 0 | 35 | 15 | 13 | 12 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
-| Dokumentacija i dnevnik sastanaka | 0 | 2 | 6 | 6 | 10 | 14 | 7 | 5 | 5 | 5 | 5 | 5 | 5 | TC, DI, IC |
+| Planiranje i razrada specifikacije programske potpore | 0 | 0 | 4 | 2 | 1 | 2 | 20 | 25 | 40 | 45 | 30 | 5 | 0 | Svi |
+| Korištenje i upoznavanje tehnologija i alata | 0 | 0 | 25 | 15 | 13 | 12 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | Svi |
+| Dokumentacija i dnevnik sastanaka | 0 | 2 | 6 | 6 | 10 | 20 | 20 | 1 | 1 | 3 | 5 | 10 | 0 | TC, DI, IC |
 | Vizualni dizajn | 0 | 0 | 4 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | DI |
 | Baza podataka | 0 | 0 | 4 | 8 | 10 | 8 | 4 | 4 | 4 | 2 | 2 | 2 | 2 | LZ, JJ, IC |
 | Frontend | 0 | 0 | 10 | 20 | 20 | 20 | 20 | 20 | 10 | 10 | 10 | 10 | 10 | JJ, LS, IC |
 | Backend | 0 | 5 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 6 | 6 | 6 | LZ, JJ, IC |
-| Testiranje | 0 | 0 | 0 | 2 | 2 | 4 | 4 | 10 | 10 | 10 | 10 | 10 | 10 | Svi |
-| Izrada prezentacije | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0 | 0 | 0 | 0 | 10 | 10 | Svi |
+| Testiranje | 0 | 0 | 0 | 2 | 2 | 4 | 4 | 2 | 2 | 2 | 5 | 10 | 3 | Svi |
+| Izrada prezentacije | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0 | 0 | 0 | 5 | 0 |  | Svi |
 
 # Tablica aktivnosti
 | Aktivnost / Komponenta | TC | IC | LS | DI | LŽ | JK | Ukupno sati |
@@ -190,16 +194,16 @@
 | Arhitektura i dizajn sustava | 0  | 0  | 0  | 13  | 0  | 0  | 13  |
 | Baza podataka | 0  | 0  | 0  | 0  | 8  | 0  | 8  |
 | Dijagram razreda | 0  | 0  | 0  | 5  | 0  | 0  | 5  |
-| Dijagram stanja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Dijagram aktivnosti | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Dijagram komponenti | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Dijagram stanja | 1.5  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Dijagram aktivnosti | 1.5  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Dijagram komponenti | 1  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Korištene tehnologije i alati | 6  | 6  | 6  | 7  | 8  | 6  | 39  |
 | Ispitivanje programskog rješenja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Dijagram razmještaja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Dijagram razmještaja | 1  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Upute za puštanje u pogon | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dnevnik sastajanja | 5  | 0  | 0  | 2  | 0  | 0  | 7  |
-| Zaključak i budući rad | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Popis literature | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Zaključak i budući rad | 0.5  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Popis literature | 0.5  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Izrada početne stranice | 0  | 10  | 10  | 0  | 0  | 10  | 30  |
 | Izrada baze podataka | 0  | 3  | 0  | 0  | 4  | 0  | 7 |
 | Spajanje s bazom podataka | 0  | 4  | 0  | 0  | 1  | 0  | 5  |
