@@ -11,3 +11,4 @@
 |  9 | Nadograđeni dijagrami iz prvog ciklusa | Tomislav Cvitanović | 20.1.2026 |
 |  10 | Dovršeni dijagrami u poglavlju "Arhitektura i dizajn sustava" | Tomislav Cvitanović | 20.1.2026 |
 |  11 | Napisan zaključak i budući rad | Tomislav Cvitanović | 22.1.2026 |
+|  12 | Dovršen prikaz aktivnosti grupe | Tomislav Cvitanović | 22.1.2026 |
