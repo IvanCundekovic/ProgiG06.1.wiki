@@ -124,10 +124,9 @@
 * Datum: 19. prosinca 2025.
 * Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
 * Teme sastanka:
-  1. Izvještaj o napretku
-  2. Dogovor o aktivnostima za vrijeme praznika
-* Zadaci tima:
-  1. Implementacija FZ-ova
+  1. Revidiranje ocjenjivanja nakon prvog ciklusa
+  2. Dogovor i ispravku dijagrama iz prvog ciklusa
+  3. Dogovor o aktivnostima za vrijeme praznika
 
 ## 10. sastanak
 * Datum: 9. siječnja 2026.
@@ -135,8 +134,32 @@
 * Teme sastanka:
   1. Izvještaj o napretku
 * Zadaci tima:
+  1. Implementacija FZ-ova
+  2. Nastavak na izradi dokumentacije
+
+## 11. sastanak
+* Datum: 15. siječnja 2026.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Izvještaj o napretku
+  2. Dogovor oko završne implementacije FZ-ova
+  3. Dogovor oko završetka izrade dokumentacije
+* Zadaci tima:
   1. Dovršetak implementacije FZ-ova
   2. Ispitivanje
+  3. Dovršetak implementacije
+
+## 13. sastanak
+* Datum: 21. siječnja 2026.
+* Prisustvovali: Tomislav Cvitanović, Ivan Cundeković, Luka Šepec, Dino Islamović, Leo Žižić, Jakša Jurlina
+* Teme sastanka:
+  1. Izvještaj o napretku
+  2. Završno ispitivanje i uklanjanje bugova
+  3. Razrada dijagrama stanja, komponenata, aktivnosti i razmještaja
+* Zadaci tima:
+  1. Ispunjavanje tablice Plana rada i Tablice aktivnosti
+   
+   
 
 # Plan rada
 | Aktivnost / Komponenta | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Odgovorni |
@@ -195,5 +218,7 @@
 # Dijagram pregleda promjena 
 
 # Kjučni izazovi i rješenja
+Tijekom izrade projektnog zadatka identificirani su brojni izazovi, među kojima su se istaknuli kašnjenje u razvoju, tehničke poteškoće pri integraciji različitih tehnologija te nedostatak iskustva u planiranju i organizaciji rada. Posebno zahtjevno bilo je paralelno učenje novih alata uz istovremenu implementaciju funkcionalnosti, što je dovelo do sporijeg napretka i improviziranih rješenja.
 
+Navedeni izazovi djelomično su ublaženi kroz kontinuiranu komunikaciju unutar tima, prilagodbu opsega zadatka te fokusiranje na osnovne funkcionalnosti sustava. Iako nisu svi problemi u potpunosti riješeni, stečene su važne lekcije o važnosti realnog planiranja, jasne podjele zadataka i timske suradnje, koje su značajno doprinijele napretku tima i predstavljaju vrijedno iskustvo za buduće projekte.
 
