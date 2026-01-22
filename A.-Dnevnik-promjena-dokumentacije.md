@@ -10,4 +10,4 @@
 |  8 | Dovršena "Arhitektura i dizajn sustava" | Dino Islamović | 13.11.2025 |
 |  9 | Nadograđeni dijagrami iz prvog ciklusa | Tomislav Cvitanović | 20.1.2026 |
 |  10 | Dovršeni dijagrami u poglavlju "Arhitektura i dizajn sustava" | Tomislav Cvitanović | 20.1.2026 |
-|  11 | Napisan zaključak | Tomislav Cvitanović | 22.1.2026 |
+|  11 | Napisan zaključak i budući rad | Tomislav Cvitanović | 22.1.2026 |
