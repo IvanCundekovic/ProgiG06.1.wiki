@@ -198,7 +198,7 @@
 | Dijagram aktivnosti | 1.5  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram komponenti | 1  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Korištene tehnologije i alati | 6  | 6  | 6  | 7  | 8  | 6  | 39  |
-| Ispitivanje programskog rješenja | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
+| Ispitivanje programskog rješenja | 0  | 10  | 0  | 15  | 0  | 0  | 25  |
 | Dijagram razmještaja | 1  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Upute za puštanje u pogon | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dnevnik sastajanja | 5  | 0  | 0  | 2  | 0  | 0  | 7  |
