@@ -186,19 +186,19 @@
 |------------------------|----|----|----|----|----|----|------------|
 | Upravljanje projektom | 6  | 6  | 2  | 2  | 2  | 1  | 19  |
 | Opis projektnog zadatka | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
-| Funkcionalni zahtjevi | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
+| Funkcionalni zahtjevi | 6  | 0  | 15  | 0  | 0  | 0  | 6  |
 | Opis pojedinih obrazaca | 4  | 0  | 0  | 0  | 0  | 0  | 4  |
 | Dijagram obrazaca | 6  | 0  | 0  | 0  | 0  | 0  | 6  |
 | Sekvencijski dijagrami | 5  | 0  | 0  | 0  | 0  | 0  | 5  |
 | Opis ostalih zahtjeva | 3  | 0  | 0  | 0  | 0  | 0  | 3  |
-| Arhitektura i dizajn sustava | 0  | 0  | 0  | 13  | 0  | 0  | 13  |
+| Arhitektura i dizajn sustava | 0  | 0  | 2  | 13  | 0  | 0  | 13  |
 | Baza podataka | 0  | 0  | 0  | 0  | 8  | 0  | 8  |
 | Dijagram razreda | 0  | 0  | 0  | 5  | 0  | 0  | 5  |
 | Dijagram stanja | 1.5  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram aktivnosti | 1.5  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dijagram komponenti | 1  | 0  | 0  | 0  | 0  | 0  | 0  |
-| Korištene tehnologije i alati | 6  | 6  | 6  | 7  | 8  | 6  | 39  |
-| Ispitivanje programskog rješenja | 0  | 10  | 0  | 15  | 0  | 0  | 25  |
+| Korištene tehnologije i alati | 6  | 6  | 16  | 7  | 8  | 6  | 39  |
+| Ispitivanje programskog rješenja | 0  | 10  | 10  | 15  | 0  | 0  | 25  |
 | Dijagram razmještaja | 1  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Upute za puštanje u pogon | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
 | Dnevnik sastajanja | 5  | 0  | 0  | 2  | 0  | 0  | 7  |
