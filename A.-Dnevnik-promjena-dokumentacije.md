@@ -9,7 +9,11 @@
 |  7 | Napisana "Specifikacija zahtjeva sustava" | Tomislav Cvitanović | 12.11.2025 |
 |  8 | Dovršena "Arhitektura i dizajn sustava" | Dino Islamović | 13.11.2025 |
 |  9 | Nadograđeni dijagrami iz prvog ciklusa | Tomislav Cvitanović | 20.1.2026 |
-|  10 | Dovršeni dijagrami u poglavlju "Arhitektura i dizajn sustava" | Tomislav Cvitanović | 20.1.2026 |
-|  11 | Tehnologije za implementaciju aplikacije | Tomislav Cvitanović | 23.1.2026 |
-|  12 | Napisan zaključak i budući rad | Tomislav Cvitanović | 22.1.2026 |
-|  13 | Dovršen prikaz aktivnosti grupe | Tomislav Cvitanović | 22.1.2026 |
+|  10 | Upisani neki ispitni slučajevi | Dino Islamović | 20.1.2026.|
+|  11 | Dovršeni dijagrami u poglavlju "Arhitektura i dizajn sustava" | Tomislav Cvitanović | 20.1.2026 |
+|  12 | Upisani novi ispitni slučajevi | Dino Islamović | 21.1.2026. |
+|  12 | Tehnologije za implementaciju aplikacije | Tomislav Cvitanović | 22.1.2026 |
+|  13 | Napisan zaključak i budući rad | Tomislav Cvitanović | 22.1.2026 |
+|  14 | Dovršen prikaz aktivnosti grupe | Tomislav Cvitanović | 22.1.2026 |
+|  15 | Dobršeno upisivanje ispitnih slučajeva | Dino Islamović | 23.1.2026. |
+|  16 | Zadnji pregled dokumentacije | Dino Islamović | 23.1.2026.|
