@@ -221,6 +221,9 @@
 
 # Dijagram pregleda promjena 
 
+<img width="817" height="328" alt="image" src="https://github.com/user-attachments/assets/ab6cd9a8-c8a5-4c3e-9ef3-a313344de4c9" />
+
+
 # Kjučni izazovi i rješenja
 Tijekom izrade projektnog zadatka identificirani su brojni izazovi, među kojima su se istaknuli kašnjenje u razvoju, tehničke poteškoće pri integraciji različitih tehnologija te nedostatak iskustva u planiranju i organizaciji rada. Posebno zahtjevno bilo je paralelno učenje novih alata uz istovremenu implementaciju funkcionalnosti, što je dovelo do sporijeg napretka i improviziranih rješenja.
 
